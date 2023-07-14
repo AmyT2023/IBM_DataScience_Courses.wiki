@@ -2,3 +2,5 @@
 [MarkDown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
 [IBN Data platform gallery](https://dataplatform.cloud.ibm.com/gallery?context=cpdaas)
+
+[Data Science Methodology](https://author-ide.skills.network/render?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZF9pbnN0cnVjdGlvbnNfdXJsIjoiaHR0cHM6Ly9jZi1jb3Vyc2VzLWRhdGEuczMudXMuY2xvdWQtb2JqZWN0LXN0b3JhZ2UuYXBwZG9tYWluLmNsb3VkL0lCTURldmVsb3BlclNraWxsc05ldHdvcmstRFMwMTAzRU4tU2tpbGxzTmV0d29yay9sYWJzL01vZHVsZSUyMDEvQ1JJU1AtRE0ubWQiLCJ0b29sX3R5cGUiOiJ0aGVpYSIsImFkbWluIjpmYWxzZSwiaWF0IjoxNjgzNzQ5OTY2fQ.dn1nYO7SmJSnAr_5nSy1qJ63HDAgs3MOKX97SuVu4fE)
